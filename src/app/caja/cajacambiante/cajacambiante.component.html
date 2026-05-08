@@ -1,0 +1,16 @@
+<div class="contenedor">
+
+  <div
+    class="caja"
+    [style.background]="colorActual">
+  </div>
+
+  <h2>
+    {{ textoActual }}
+  </h2>
+
+  <app-botoncambiante
+    (sendColor)="recibirColor($event)">
+  </app-botoncambiante>
+
+</div>

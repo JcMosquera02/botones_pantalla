@@ -1,0 +1,33 @@
+.contenedor{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+
+  margin-top: 40px;
+}
+
+.botones{
+  display: flex;
+  gap: 10px;
+}
+
+button{
+  padding: 10px 20px;
+  border: none;
+  border-radius: 10px;
+
+  justify-content: center;
+  align-items: center;
+  
+
+  cursor: pointer;
+
+  font-size: 16px;
+
+  transition: 0.3s;
+}
+
+button:hover{
+  transform: scale(1.05);
+}
